@@ -28,4 +28,4 @@ repository_runner: "[ \"self-hosted\", \"Linux\", \"vm\" ]"
 #repository_runner: "[ \"ubuntu-latest\" ]"
 
 # when this should run
-cron_job: "schedule:\n   - cron: '0 6 * * *'"
+cron_job: ""

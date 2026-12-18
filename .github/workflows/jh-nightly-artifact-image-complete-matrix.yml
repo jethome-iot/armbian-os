@@ -4,8 +4,7 @@
 name: "JH Nightly Build Artifacts and Images"
 
 on:
-  schedule:
-   - cron: '0 6 * * *'
+  
   workflow_call:
     inputs:
       ref:                      # commit id
